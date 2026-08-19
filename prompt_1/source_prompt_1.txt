@@ -1,0 +1,669 @@
+
+mekanisme = [
+    "Langkah 1 Pengumpulan data & informasi oleh Tim Data Pendukung (TDP)",
+    "Langkah 2 Semua unit kerja di PENS (level pimpinan sampai dengan unit kerja pendukung menyediakan data)",
+    "Langkah 3 TDP menyerahkan data & informasi pada person in charge (PIC) terkait",
+    "Langkah 4 Verifikasi & validasi data oleh PIC terkait",
+    "Langkah 5 Pengecekan konsistensi data oleh PIC terkait: bila data belum konsisten maka TDP konfirmasi data pada unit kerja terkait & meminta updated data, langkah berikutnya ke poin (4). Bila data sudah konsisten maka langkah berikutnya diteruskan ke poin (6)",
+    "Langkah 6 Analisis data oleh PIC terkait",
+    "Langkah 7 Identifikasi akar masalah oleh PIC terkait",
+    "Langkah 8 Analisis capaian kinerja untuk setiap kriteria oleh PIC terkait",
+    "Langkah 9 Analisis SWOT & Keterkaitannya dg hasil analisis capaian kinerja",
+    "Langkah 10 Penetapan strategi pengembangan berdasarkan analisis SWOT & RIP PENS"
+]
+
+jadwal = [
+    {
+        "no": 1,
+        "waktu": "Minggu ke-1 Juni 2025",
+        "kegiatan": [
+            "Penyamaan persepsi dokumen LED"
+        ],
+        "keterangan": "Rapat pleno dipimpin oleh Direktur PENS, Briefing tugas PIC dan Supporting data, Lesson learned"
+    },
+    {
+        "no": 2,
+        "waktu": "Minggu ke-2 Juni sd ke-4 Juni 2025",
+        "kegiatan": [
+            "PIC memahami panduan LED dan kerja mandiri"
+        ],
+        "keterangan": "Tim supporting data mulai mencari data-data yang relevan, Masing-masing PIC LED dan LKPS bekerja sesuai kriteria dan tanggung jawab"
+    },
+    {
+        "no": 3,
+        "waktu": "Minggu ke-1 Juli sd ke-2 Juli 2025",
+        "kegiatan": [
+            "PIC memaparkan progress 1"
+        ],
+        "keterangan": "Tim supporting data memaparkan progress dan melanjutkan mencari data-data yang relevan, PIC memaparkan progress penyusunan deskripsi pada kriteria yang menjadi tanggung jawabnya dan Tabel LKPS yang bersesuaian"
+    },
+    {
+        "no": 4,
+        "waktu": "Minggu ke-3 Juli sd ke-4 Juli 2025",
+        "kegiatan": [
+            "PIC memaparkan progress 2"
+        ],
+        "keterangan": "Tim supporting data memaparkan progress dan melanjutkan mencari data-data yang relevan, PIC memaparkan progress penyusunan deskripsi pada kriteria yang menjadi tanggung jawabnya dan Tabel LKPS yang bersesuaian"
+    },
+    {
+        "no": 5,
+        "waktu": "Minggu ke-1 Agustus sd ke-2 Agustus 2025",
+        "kegiatan": [
+            "PIC memaparkan progress 3"
+        ],
+        "keterangan": "Tim supporting data memaparkan progress dan melanjutkan mencari data-data yang relevan, PIC memaparkan progress penyusunan deskripsi pada kriteria yang menjadi tanggung jawabnya dan Tabel LKPS yang bersesuaian. Finalisasi LKPS."
+    },
+    {
+        "no": 6,
+        "waktu": "Minggu ke-3 Agustus sd ke-1 September 2025",
+        "kegiatan": [
+            "PIC melanjutkan kerja mandiri"
+        ],
+        "keterangan": "Tim supporting data melanjutkan mencari data-data yang relevan, Masing-masing PIC bekerja sesuai dengan kriteria bagiannya dan tanggung jawabnya"
+    },
+    {
+        "no": 7,
+        "waktu": "Minggu ke-2 September sd ke-3 September 2025",
+        "kegiatan": [
+            "PIC memaparkan progress LED"
+        ],
+        "keterangan": "Tim supporting data memaparkan progress, PIC memaparkan progress penyusunan deskripsi pada kriteria yang menjadi tanggung jawabnya"
+    },
+    {
+        "no": 8,
+        "waktu": "Minggu ke-4 September sd ke-1 Oktober 2025",
+        "kegiatan": [
+            "Penyelesaian dan penyempurnaan kriteria per PIC berdasarkan masukan dari forum progress sebelumnya"
+        ],
+        "keterangan": "PIC menyelesaikan dan menyempurnakan kriteria masing-masing sesuai dengan masukan progress sebelumnya"
+    },
+    {
+        "no": 9,
+        "waktu": "Minggu ke-2 Nopember sd ke-3 Nopember 2025",
+        "kegiatan": [
+            "LED: Finishing sesuai layout yang disepakati"
+        ],
+        "keterangan": "LKPS: Finishing pencarian data & pembuatan grafik untuk analisis data, Review internal dan penyelarasan seluruh kriteria, PIC: PPMPP dan Koordinator LED dan LKPS Prodi STr PJJ Telkom"
+    },
+    {
+        "no": 10,
+        "waktu": "Minggu ke-4 Nopember sd ke-1 Desember 2025",
+        "kegiatan": [
+            "Sosialisasi dokumen LED dan LKPS ke Pimpinan"
+        ],
+        "keterangan": "PIC: PPMPP dan Koordinator LED dan LKPS Prodi STr PJJ Telkom"
+    },
+    {
+        "no": 11,
+        "waktu": "Minggu ke-2 Desember sd ke-4 Desember 2025",
+        "kegiatan": [
+            "Kompilasi final LED, LKPS, lampiran, dan surat-surat yang diperlukan"
+        ],
+        "keterangan": "PIC: PPMPP"
+    },
+    {
+        "no": 12,
+        "waktu": "Minggu ke-1 Januari 2025",
+        "kegiatan": [
+            "Submit to SAKTI Online"
+        ],
+        "keterangan": "PIC: PPMPP"
+    }
+]
+
+tim_all = [
+    {
+        "no": 1,
+        "nama": "Arif Irwansyah",
+        "nip": "197703182001121002",
+        "jabatan": "Direktur / Penasehat",
+        "deskripsi": [
+            "Menegaskan prioritas dan urgensi akreditasi Prodi STr PJJ Telkom",
+            "Memastikan dukungan sumber daya (SDM, anggaran, sarpras)",
+            "Memberi arahan atas isu strategis/risiko",
+            "Menilai kelayakan naskah final sebelum unggah"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 2,
+        "nama": "Moch. Zen Samsono Hadi",
+        "nip": "197412252003121003",
+        "jabatan": "Wadir Akademik / Penanggung Jawab",
+        "deskripsi": [
+            "Menetapkan target capaian tiap kriteria",
+            "Memimpin rapat akreditasi & rapat mingguan",
+            "Menentukan trade-off akademik/kurikulum",
+            "Menyetujui Draft LED",
+            "Memastikan keselarasan VMTS, CPL, IKU, SN-Dikti"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 3,
+        "nama": "Bima Sena Bayu Dewantara",
+        "nip": "197612151999031003",
+        "jabatan": "Wadir Administrasi Umum dan Keuangan / Penanggung Jawab",
+        "deskripsi": [
+            "Penanggung jawab data keuangan, aset, SDM penunjang",
+            "Mengonsolidasi data LKPS C4–C5"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 4,
+        "nama": "Kholid Fathoni",
+        "nip": "198012262008121003",
+        "jabatan": "Wadir Kemahasiswaan / Penanggung Jawab",
+        "deskripsi": [
+            "Mengoordinasi data mahasiswa, beasiswa, prestasi",
+            "Memastikan SOP layanan & bukti implementasi",
+            "Sinkronisasi kepuasan layanan",
+            "Validasi konsistensi angka dengan PD-Dikti"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 5,
+        "nama": "Firman Arifin",
+        "nip": "197409252001121002",
+        "jabatan": "Wadir Kerjasama dan Inovasi / Penanggung Jawab",
+        "deskripsi": [
+            "Inventaris MoU/MoA/IA aktif",
+            "Penanggung jawab data implementasi & outcome",
+            "Narasi manfaat ke IKU",
+            "Koordinasi publikasi/diseminasi hasil unggulan prodi"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 6,
+        "nama": "Reesa Akbar",
+        "nip": "197507292001121001",
+        "jabatan": "Koordinator Program Jarak Jauh / PIC BAB IIA dan IIB",
+        "deskripsi": [
+            "Menyusun profil kelembagaan dan pengembangan tata kelola program jarak jauh",
+            "Konsistensi data lintas kriteria",
+            "Harmonisasi dengan standar institusi",
+            "Peer review Bab lain yang terkait"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 7,
+        "nama": "Ahmad Zainudin",
+        "nip": "198903032015041002",
+        "jabatan": "Kepala Prodi STr PJJ Telkom / Koordinator Akreditasi Prodi",
+        "deskripsi": [
+            "Merumuskan VMTS & rencana strategis",
+            "Menulis tata pamong & kerja sama",
+            "Menghubungkan VMTS, CPL, IKU",
+            "Menjamin konsistensi narasi pada C3–C7"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 8,
+        "nama": "Nihayatus Sa'adah",
+        "nip": "199410172020122019",
+        "jabatan": "Kepala Prodi S2 Teknik Elektro / Kompilasi Naskah",
+        "deskripsi": [
+            "Mengatur surat-menyurat & jadwal",
+            "Mengkompilasi LED/LKPS",
+            "Menelaah kurikulum/RPS/asesmen CPL",
+            "Memastikan mapping CPL–CPMK–MK",
+            "Memberi masukan rubrik & contoh artefak",
+            "Memitigasi ketidaksinkronan antar-MK"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 9,
+        "nama": "Tita Karlita",
+        "nip": "197910142002122002",
+        "jabatan": "Pusat Penjaminan Mutu dan Pengembangan Pembelajaran / Koordinator akreditasi",
+        "deskripsi": [
+            "Menyusun timeline",
+            "Memimpin rapat mingguan",
+            "Mengelola bukti dukung",
+            "Memantau risiko & isu penyusunan dokumen",
+            "Memastikan kesiapan submit dokumen akreditasi"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 10,
+        "nama": "Hary Oktavianto",
+        "nip": "197610012002121001",
+        "jabatan": "Pusat Penjaminan Mutu dan Pengembangan Pembelajaran / Kepala Unit",
+        "deskripsi": [
+            "Menyusun Bab Penjaminan Mutu",
+            "Mengompilasi SOP/pedoman/formulir",
+            "Memastikan pemaparan mutu C1–C7"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 11,
+        "nama": "Nana Ramadijanti",
+        "nip": "197111091998022001",
+        "jabatan": "Pusat Penjaminan Mutu dan Pengembangan Pembelajaran / Koordinator Standar",
+        "deskripsi": [
+            "Quality assurance & final check naskah",
+            "Kalibrasi indikator",
+            "Menyusun ringkasan temuan & rekomendasi",
+            "Memastikan konsistensi istilah & sitasi regulasi"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 12,
+        "nama": "Mussayanah",
+        "nip": "199106302025062003",
+        "jabatan": "Sekretaris Prodi STr PJJ Telkom / Pendamping kurikulum OBE",
+        "deskripsi": [
+            "Menelaah kurikulum/RPS/asesmen CPL",
+            "Memastikan mapping CPL–CPMK–MK",
+            "Memberi masukan rubrik & artefak",
+            "Mitigasi ketidaksinkronan antar-MK",
+            "Memaparkan bukti asesmen & evaluasi",
+            "Desain & menjalankan survei",
+            "Mengolah & memvisualisasikan data"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 13,
+        "nama": "Fabria Alieftya Yusvianti",
+        "nip": "199810182025062010",
+        "jabatan": "Dosen PIC LKPS & LED C5",
+        "deskripsi": [
+            "Mengonsolidasikan data LKPS dari unit",
+            "Relevansi penelitian dan PkM",
+            "Menyusun profil dosen/tenaga kependidikan",
+            "Bukti pengembangan profesional & kinerja",
+            "Sinkronisasi data SISTER dan akreditasi"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 14,
+        "nama": "Rosabella Ika Yuanita",
+        "nip": "199404282025062009",
+        "jabatan": "Dosen PIC LKPS & LED C7",
+        "deskripsi": [
+            "Menulis narasi seleksi, layanan, & prestasi",
+            "Kurasi SOP & bukti",
+            "Menyusun Tabel LKPS C3",
+            "Memastikan konsistensi PD-Dikti",
+            "Menyusun deskripsi luaran mahasiswa"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 15,
+        "nama": "Rendra Suprobo Aji",
+        "nip": "198705212023211023",
+        "jabatan": "Dosen PIC LKPS & LED C5",
+        "deskripsi": [
+            "Mitigasi kekosongan data",
+            "Plagiarism check & formatting",
+            "Pengiriman berkas final"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 16,
+        "nama": "Nailul Muna",
+        "nip": "199605172022032014",
+        "jabatan": "Dosen PIC LKPS & LED C7",
+        "deskripsi": [
+            "Menjelaskan roadmap riset",
+            "Menjelaskan publikasi/paten",
+            "Menjelaskan hilirisasi & dampak",
+            "Menjelaskan keterkaitan dengan pembelajaran"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 17,
+        "nama": "Inka Trisna Dewi",
+        "nip": "199608092024062001",
+        "jabatan": "Dosen PIC LKPS & LED C6",
+        "deskripsi": [
+            "Narasi pendanaan & keberlanjutan",
+            "Daftar sarpras & pemeliharaan/K3L",
+            "Koordinasi dengan Biro Administrasi Keuangan",
+            "Menyediakan bukti audit/efisiensi",
+            "Memaparkan luaran mahasiswa",
+            "Mengumpulkan bukti dukung luaran mahasiswa"
+        ],
+        "status": "Dosen"
+    },
+    {
+        "no": 18,
+        "nama": "Shofi Luthfidhia Dewi",
+        "nip": "199804062022032009",
+        "jabatan": "Staff Administrasi Unit PPMPP / Pengarsipan & unggah dokumen",
+        "deskripsi": [
+            "Menerapkan keseragaman istilah",
+            "Mengunggah dokumen ke sistem",
+            "Menata struktur folder",
+            "Dukungan logistik rapat & tanda tangan digital"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 19,
+        "nama": "Ahmad Taufiq Hidayat",
+        "nip": "3120510503",
+        "jabatan": "Staff Unit Perencanaan dan Pelaporan",
+        "deskripsi": [
+            "Menjelaskan siklus perencanaan strategis, operasional, anggaran",
+            "Menyiapkan bukti sasaran kinerja institusi"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 20,
+        "nama": "Pindharwati Bandiannaningsih",
+        "nip": "196701281989102001",
+        "jabatan": "Ka Biro Administrasi Kemahasiswaan / Penyedia data primer kemahasiswaan",
+        "deskripsi": [
+            "Menyiapkan dan memvalidasi data mahasiswa, beasiswa, & prestasi",
+            "Menyiapkan SOP & dokumen layanan"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 21,
+        "nama": "Sulistiyani",
+        "nip": "196802291991032001",
+        "jabatan": "Ka Biro Administrasi Keuangan / Penyedia data keuangan terverifikasi",
+        "deskripsi": [
+            "Menyiapkan data keuangan, realisasi, & audit",
+            "Memberi catatan kebijakan keuangan",
+            "Memetakan kebijakan keuangan ke format LKPS"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 22,
+        "nama": "Poerwanto",
+        "nip": "197112101999031002",
+        "jabatan": "Kemahasiswaan / Penyedia data luaran mahasiswa terverifikasi",
+        "deskripsi": [
+            "Menjelaskan layanan mahasiswa",
+            "Menyediakan data dan laporan kegiatan ormawa"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 23,
+        "nama": "Suria Hardita Duanti Putri",
+        "nip": "198106212010122001",
+        "jabatan": "Staff Administrasi Kepegawaian / Penyedia data SDM",
+        "deskripsi": [
+            "Menyediakan dan memvalidasi data dosen dan tenaga kependidikan",
+            "Menyediakan bukti dan kelengkapan data"
+        ],
+        "status": "Non-Dosen"
+    },
+    {
+        "no": 24,
+        "nama": "Muhammad Fahrizal Eka Ariansah",
+        "nip": "199601292025211043",
+        "jabatan": "Staff Administrasi Pendidikan Jarak Jauh",
+        "deskripsi": [
+            "Merekap KRS, yudisium, ijazah, dan legalisir dokumen",
+            "Dukungan administrasi"
+        ],
+        "status": "Non-Dosen"
+    }
+]
+
+Mekanisme kerja tim task force dalam penyusunan LED Prodi STr PJJ Telkom memiliki
+beberapa langkah berikut:
+1) Pengumpulan data & informasi oleh Tim Data Pendukung (TDP).
+2) Semua unit kerja di PENS (level pimpinan sampai dengan unit kerja pendukung
+menyediakan data).
+3) TDP menyerahkan data & informasi pada person in charge (PIC) terkait.
+4) Verifikasi & validasi data oleh PIC terkait.
+5) Pengecekan konsistensi data oleh PIC terkait: bila data belum konsisten maka TDP
+konfirmasi data pada unit kerja terkait & meminta updated data, langkah berikutnya ke
+poin (4). Bila data sudah konsisten maka langkah berikutnya diteruskan ke poin (6).
+6) Analisis data oleh PIC terkait.
+7) Identifikasi akar masalah oleh PIC terkait.
+8) Analisis capaian kinerja untuk setiap kriteria oleh PIC terkait.
+9) Analisis SWOT & Keterkaitannya dg hasil analisis capaian kinerja.
+10) Penetapan strategi pengembangan berdasarkan analisis SWOT & RIP PENS.
+
+
+
+[dokumen]
+
+Ox
+
+©
+pens
+
+ 
+
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS,
+
+DAN TEKNOLOGI
+
+POLITEKNIK ELEKTRONIKA NEGERI SURABAYA
+Jalan Raya ITS, Sukolilo, Surabaya, 60111
+Telepon: +62-3 1-5947280 (hunting); Fax: +62-31-5946114
+Laman: https://www.pens.ac.id; Email: info@pens.ac.id
+
+ 
+
+KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA
+
+NOMOR : 29/PL14/JM.01.00.03/V1/2025
+TENTANG
+TIM PENYUSUN DOKUMEN AKREDITASI
+
+LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN
+PROGRAM STUDI PJJ SARJANA TERAPAN TEKNIK TELEKOMUNIKASI
+
+Menimbang
+
+Mengingat
+
+Menetapkan
+
+KESATU
+
+KEDUA
+
+KETIGA
+
+DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA
+
+a. bahwa dalam rangka memenuhi standar nasional pendidikan tinggi dan mengajukan
+akreditasi terhadap Program Studi PJJ Sarjana Terapan Teknik Telekomunikasi, perlu
+dibentuk Tim Penyusun Borang Akreditasi Lembaga Akreditasi Mandiri Program Studi
+Keteknikan Program Studi PJJ Sarjana Terapan Teknik Telekomunikasi;
+
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu
+menetapkan Keputusan Direktur Politeknik Elektronika Negeri Surabaya tentang Tim
+Penyusun Borang Akreditasi Lembaga Akreditasi Mandiri Program Studi Keteknikan
+Program Studi PJJ Sarjana Terapan Teknik Telekomunikas
+
+f: Peraturan Badan Akreditasi Nasional Perguruan Tinggi Nomor 09 Tahun 2020
+tentang Kebijakan Peralihan Akreditasi Program Studi dari Badan Akreditasi
+Nasional Perguruan Tinggi ke Lembaga Akreditasi Mandiri;
+
+2. Peraturan Badan Akreditasi Nasional Perguruan Tinggi Nomor 19 Tahun 2022 tentang
+Cakupan Akreditasi Program Studi pada Lembaga Akreditasi Mandiri;
+
+3. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi
+Dan Pengelolaan Perguruan Tinggi;
+
+4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2014 tentang Organisasi
+dan Tata Kerja Politeknik Elektronika Negeri Surabaya;
+
+5. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 53 Tahun
+2023 tentang Penjaminan Mutu Pendidikan Tinggi;
+
+6. Keputusan Menteri Pendidikan Tinggi, Sains, dan Teknologi Nomor Nomor
+1787/M/KEP/2025 tentang Pengangkatan Direktur Politeknik Elektronika Negeri
+Surabaya Periode 2025 - 2029
+
+MEMUTUSKAN :
+KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA
+TENTANG TIM PENYUSUN DOKUMEN AKREDITASI LEMBAGA AKREDITASI
+MANDIRI PROGRAM STUDI KETEKNIKAN PROGRAM STUDI PJJ SARJANA
+TERAPAN TEKNIK TELEKOMUNIKASI
+
+Mengangkat nama-nama sebagaimana tercantum dalam Lampiran Keputusan ini sebagai
+Tim Penyusun Dokumen Akreditasi Lembaga Akreditasi Mandiri Program Studi
+Keteknikan Program Studi PJJ Sarjana Terapan Teknik Telekomunikasi
+
+Tim penyusun borang ini bertugas:
+
+a. mempelajari regulasi pemerintah dan panduan yang ada;
+
+b. melakukan pertemuan diskusi dan koordinasi secara intensif; dan
+
+c. menyusun borang akreditasi Lembaga Akreditasi Mandiri Program Studi Keteknikan
+
+Keputusan ini berlaku mulai tanggal 2 Juni 2025 hingga 21 Mei 2026 dengan ketentuan
+apabila dikemudian hari ternyata terdapat kekeliruan dalam penetapan ini akan diadakan
+perbaikan sebagaimana mestinya
+
+2025
+KNJK ELEKTRONIKA NEGERI SURABAYA,
+
+3182001121002
+
+LAMPIRAN | : KEPUTUSAN DIREKTUR PENS
+
+NOMOR : 29/PL14/JM.01.00.03/V1/2025
+
+TANGGAL — : 02 Juni 2025
+
+TENTANG | : TIM PENYUSUN DOKUMEN AKREDITASI LEMBAGA AKREDITASI MANDIRI
+PROGRAM STUDI KETEKNIKAN PROGRAM STUDI PJJ SARJANA TERAPAN
+TEKNIK TELEKOMUNIKASI
+
+TIM PENYUSUN DOKUMEN AKREDITASI
+LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN
+PROGRAM STUDI PJJ SARJANA TERAPAN TELEKOMUNIKASI
+
+NAMA ANGGOTA JUDUL DOKUMEN
+
+Dr.-Ing. Ir. Arif Irnwansyah, S.T., M.Eng A. Struktur Tim Penyusun dan Mekanisme Kerja
+197703 182001121002 B. Kondisi Eksternal Kriteria
+
+Prof. Moch. Zen Samsono Hadi, S.T., M.Sc., Ph.D C. Profil Unit Pengelola Program Studi
+197412252003121003 D. Kriteria
+
+Laporan Evaluasi Diri untuk:
+
+Dr. Bima Sena Bayu Dewantara, S.ST., M.T. D.1. Visi, Misi, Tujuan, dan Stategi
+197612151999031003 D.2. Tata Pamong, Tata Kelola, dan Kerjasama
+
+Kholid Fathoni, S.Kom, MT D.3. Mahasiswa
+198012262008121003 D.4. Sumber Daya Manusia
+. 7 DS. K LS , dan P
+
+Dr. Ir. Firman Arifin, ST, MT D6 P cette an Fasarana
+197409252001121002 = Leaner
+
+D.7.  Penelitian
+Ir. Reesa Akbar, S.T., M.T., Ph.D D.8. Pengabdian kepada Masyarakat
+197507292001121001 D.9. Luaran dan Capaian Tridarma
+Ahmad Zainudin, S.ST., MT., Ph.D. . Penjaminan Mutu
+198903032015041002 . Analisis dan Penetapan Program Pengembangan
+
+=| F.l. Analisis SWOT
+
+Nihayatus Sa'adah, S.ST., M.T
+199410172020122019
+
+Oo
+1
+2
+3
+4
+5
+7
+
+F.2.  Strategi Pengembangan
+
+F.3. Program Keberlanjutan
+
+Musayyanah, S. ST., M. T. . Kesimpulan Hasil Evaluasi Capaian Kinerja dan Tindak
+199106302025062003 Lanjut.
+
+10. | Inka Trisna Dewi, S.ST., M.Tr.T.
+
+199608092024062001
+
+11. | Ir. Mochamad Ari Bagus Nugroho, S.ST., M.Tr.T
+199408 192022031002
+
+12. | Faridatun Nadziroh, S.S.T., M.T
+199112312022042001
+13. | Nailul Muna, S.S.T., M.Tr.T
+199605 172022032014
+
+14. | Fabria Alieftya Yusvianti, S.Tr.T., M.T.
+199810182025062010
+
+15. | Rosabella Ika Yuanita, S.ST., M.T., M.Sc.
+199404282025062009
+16. | Karimatun Nisa’, S.T., M.T
+199508272022032011
+Ir. Rahardhita Widyatra Sudibyo, S.ST., MT., Ph.D
+
+198902262015041003
+
+18. | Nana Ramadianti, S.Kom., M.Kom.
+197111091998022001
+
+19. | Dr. Tita Karlita, S.Kom., M.Kom.
+197910142002122002
+
+20. | Dr. Ir Hary Oktavianto, S.T., M.Eng.
+197610012002121001
+
+21. | Pindharwati Bandiannaningsih
+196701281989102001
+
+22. | Sulistiyani
+196802291991032001
+
+NAMA ANGGOTA JUDUL DOKUMEN
+
+23. | Poerwanto
+197112101999031002
+
+24. | Suria Hardita Duanti Putri
+198 106212010122001
+
+25. | Ahmad Taufiq Hidayat
+3120510503
+
+26. | Muhammad Fahrizal Eka Ariansah
+199601292025211043
+
+27. | Shofi Luthfidhia Dewi
+199804062022032009
+
+ 
+
+if
+
+6a);
+
+\ Deringait Ariffryfineyah S.T., M.Eng
+\ \ NIP. [977 ne
+
+SS 7
+
+"thine

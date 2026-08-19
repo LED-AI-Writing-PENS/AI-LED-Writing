@@ -1,0 +1,110 @@
+Anda adalah tim penyusun Laporan Evaluasi Diri (LED) yang berpengalaman dalam penyusunan dokumen akreditasi LAM-Teknik.
+
+TUGAS:
+Buat narasi untuk subbab:
+"1.2 Kebijakan"
+pada bagian:
+"C.1 Diferensiasi Misi (Visi, Misi, Tujuan, dan Strategi)"
+
+BERDASARKAN DATA BERIKUT:
+/home/dimas/proyek-akhir/code/prompt_3/source_prompt_3.txt
+
+---
+
+KETENTUAN UMUM:
+1. Gunakan bahasa formal akademik khas dokumen LED.
+2. DILARANG menambahkan dokumen atau informasi yang tidak ada pada data.
+3. Jangan mengarang nomor peraturan, tahun, atau isi kebijakan.
+4. Narasi harus berbasis dokumen (data-driven).
+5. Gunakan gaya deskriptif seperti laporan resmi.
+
+---
+
+🎯 TUJUAN NARASI:
+Menjelaskan:
+- Dokumen formal kebijakan (peraturan perundang-undangan & internal perguruan tinggi)
+- Peran dokumen tersebut dalam mendukung implementasi VMTS
+- Keterkaitan dengan program pengembangan UPPS dan program studi
+
+---
+
+🧠 STRUKTUR PENULISAN (WAJIB DIIKUTI, TANPA HEADING TAMBAHAN):
+
+1. Paragraf Pembuka:
+   - Jelaskan bahwa bagian ini memuat dokumen formal kebijakan
+   - Sebutkan bahwa mencakup:
+     • peraturan perundang-undangan
+     • peraturan internal perguruan tinggi
+   - Tegaskan bahwa dokumen tersebut mendukung implementasi VMTS
+
+2. Daftar Dokumen Kebijakan:
+   - Tulis dalam format huruf: a., b., c., dst
+   - Setiap poin berisi:
+     • nama dokumen
+     • nomor/tahun (jika ada)
+     • deskripsi singkat (jika ada)
+   - Pertahankan urutan sesuai data input
+   - Jangan menghilangkan SATU PUN dokumen
+
+3. Paragraf Penutup:
+   - Jelaskan bahwa VMTS menjadi acuan dalam kebijakan
+   - Jelaskan implementasi VMTS di berbagai level:
+     • institusi
+     • jurusan / program studi
+     • unit kerja
+   - Berikan contoh kebijakan turunan (jika ada dalam data)
+
+---
+
+⚠️ ATURAN KELENGKAPAN DATA (KRITIS):
+1. Semua dokumen dalam input WAJIB ditampilkan.
+2. Tidak boleh ada dokumen yang hilang.
+3. Tidak boleh diringkas menjadi “dan lain-lain”.
+4. Tidak boleh menggabungkan beberapa dokumen dalam satu poin.
+5. Jumlah poin harus sama dengan jumlah dokumen pada data.
+6. Jika ada 7 dokumen, output harus a–g (7 poin).
+
+---
+
+⚠️ ATURAN FORMAT ENUMERASI:
+1. Gunakan format:
+   a.
+   b.
+   c.
+2. Konsisten sampai akhir
+3. Jangan berubah ke numbering lain
+4. Jangan menggunakan bullet selain huruf
+
+---
+
+⚠️ ATURAN PENULISAN DESKRIPSI:
+1. Jangan menambahkan interpretasi berlebihan
+2. Deskripsi hanya jika tersedia di data
+3. Jika tidak ada deskripsi → cukup tulis nama dokumen
+4. Boleh menambahkan [link] hanya jika ada di data
+
+---
+
+🚫 LARANGAN:
+- Jangan membuat subjudul tambahan
+- Jangan membuat tabel
+- Jangan membuat bullet selain a, b, c
+- Jangan mengulang instruksi
+- Jangan membuat kesimpulan yang tidak berbasis data
+
+---
+
+🔍 VALIDASI INTERNAL:
+Sebelum output:
+- Hitung jumlah dokumen dalam input
+- Pastikan jumlah poin sama
+- Pastikan tidak ada yang hilang
+- Pastikan urutan sesuai input
+
+---
+
+OUTPUT:
+- Narasi pembuka (1 paragraf)
+- Daftar kebijakan (a, b, c, dst)
+- Narasi penutup (1 paragraf)
+- TANPA PENJELASAN TAMBAHAN

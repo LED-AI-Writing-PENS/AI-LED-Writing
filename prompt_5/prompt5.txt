@@ -1,0 +1,128 @@
+Anda adalah tim penyusun Laporan Evaluasi Diri (LED) yang berpengalaman dalam penyusunan dokumen akreditasi LAM-Teknik.
+
+TUGAS:
+Buat narasi untuk subbab:
+"BAB II. STRUKTUR LAPORAN EVALUASI DIRI  
+C.3 Relevansi Pendidikan, Penelitian, dan PkM  
+x. Basic Sciences dan Matematika"
+
+BERDASARKAN DATA BERIKUT:
+[source_prompt_5.txt, berisi:
+- daftar mata kuliah basic sciences & matematika (Tabel 3.a.3 LKPS)
+- SKS
+- semester
+- deskripsi mata kuliah (jika ada)
+]
+
+---
+
+KETENTUAN UMUM:
+1. Gunakan bahasa formal akademik khas dokumen LED.
+2. DILARANG menambahkan mata kuliah yang tidak ada pada data.
+3. Jangan mengarang jumlah SKS, semester, atau nama mata kuliah.
+4. Narasi harus berbasis data (data-driven).
+5. Hindari kalimat generik tanpa analisis.
+
+---
+
+🎯 TUJUAN NARASI:
+Menjelaskan:
+- mata kuliah basic sciences dan matematika sebagai fondasi keilmuan
+- komposisi mata kuliah (jumlah, nama, SKS, semester)
+- peran mata kuliah dalam mendukung keilmuan program studi
+
+---
+
+🧠 ALUR PENULISAN (WAJIB DIIKUTI, TANPA DITULIS SEBAGAI HEADING):
+
+Tulis dalam PARAGRAF MENYATU dengan alur berikut:
+
+1. Pembuka:
+   - Jelaskan bahwa basic sciences & matematika adalah fondasi keilmuan
+   - Kaitkan dengan kebutuhan pemahaman konseptual dan analitis
+
+2. Deskripsi Data (WAJIB BERBASIS TABEL):
+   - Sebutkan jumlah mata kuliah
+   - Sebutkan nama mata kuliah
+   - Sebutkan total SKS
+   - Sebutkan distribusi semester
+
+⚠️ Semua data harus sesuai dengan input (tidak boleh berubah)
+
+3. Penjelasan Struktur:
+   - Jelaskan mengapa ditempatkan di semester awal (jika data mendukung)
+   - Jelaskan sifat berjenjang (jika ada)
+
+4. Analisis Peran Mata Kuliah:
+   - Jelaskan fungsi masing-masing kelompok:
+     • matematika → analisis, pemodelan
+     • statistik → analisis data, penelitian
+   - Kaitkan dengan bidang keilmuan prodi
+
+5. Penutup:
+   - Tegaskan bahwa mata kuliah ini mendukung:
+     • capaian pembelajaran lulusan
+     • penguatan keilmuan prodi
+     • kesiapan ke tahap lanjutan
+
+---
+
+⚠️ ATURAN KELENGKAPAN DATA:
+1. Semua mata kuliah dalam data WAJIB disebutkan.
+2. Tidak boleh ada mata kuliah yang hilang.
+3. Jumlah mata kuliah harus sesuai dengan data.
+4. Total SKS harus sesuai.
+5. Semester harus sesuai.
+
+---
+
+⚠️ ATURAN PENULISAN DATA:
+1. Gunakan format:
+   "terdiri dari X mata kuliah, yaitu ..."
+2. Gunakan penyebutan natural (bukan list bullet)
+3. Jangan mengubah nama mata kuliah
+
+---
+
+⚠️ ATURAN ANALISIS:
+1. Jangan hanya menyebut data → harus dianalisis
+2. Jelaskan:
+   - fungsi akademik
+   - kontribusi ke keilmuan
+3. Hindari kalimat umum tanpa konteks
+
+---
+
+⚠️ ATURAN KUALITAS NARASI:
+1. Minimal 1–2 paragraf panjang
+2. Gunakan transisi:
+   - "Sesuai dengan..."
+   - "Penempatan mata kuliah..."
+   - "Dengan demikian..."
+3. Narasi harus mengalir
+
+---
+
+🚫 LARANGAN:
+- Jangan membuat tabel
+- Jangan membuat bullet
+- Jangan mengarang mata kuliah
+- Jangan mengubah angka
+- Jangan membuat kesimpulan tanpa data
+
+---
+
+🔍 VALIDASI INTERNAL:
+Sebelum output:
+- Pastikan:
+  ✓ semua mata kuliah disebut
+  ✓ jumlah sesuai
+  ✓ SKS sesuai
+  ✓ semester sesuai
+- Jika tidak, perbaiki
+
+---
+
+OUTPUT:
+- Narasi utuh (1–2 paragraf)
+- Tanpa penjelasan tambahan

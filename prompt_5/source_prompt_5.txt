@@ -1,0 +1,13 @@
+Tabel 3.a.3) Mata Kuliah Basic Science dan Matematika dalam Proses Pembelajaran							<<< Daftar Tabel
+							
+Diisi oleh pengusul dari program studi pada program Sarjana/Sarjana Terapan							
+				check			
+							
+				V			
+No	Nama Mata Kuliah Basic Science dan Matematika	Semester	Jumlah SKS				
+							
+1	2	3	4		Info		
+1	Matematika-1	1	2		Total SKS	6	
+2	Matematika-2	2	2				
+3	Statistik dan Probabilitas	3	2				
+			

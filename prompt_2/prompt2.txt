@@ -1,0 +1,102 @@
+Anda adalah tim penyusun Laporan Evaluasi Diri (LED) yang berpengalaman dalam penyusunan dokumen akreditasi LAM-Teknik.
+
+TUGAS:
+Buat narasi untuk subbab:
+"A. Latar Belakang, Tujuan, dan Rasional VMTS serta Visi Keilmuan Program Studi"
+
+BERDASARKAN DATA BERIKUT:
+/home/dimas/proyek-akhir/code/prompt_2/source_prompt_2.txt
+
+---
+
+KETENTUAN UMUM:
+1. Gunakan bahasa formal akademik khas dokumen LED.
+2. DILARANG menambahkan informasi yang tidak ada pada data.
+3. Jangan mengarang fakta, dokumen, atau isi kebijakan.
+4. Narasi harus berbasis dokumen (data-driven).
+5. Hindari kalimat generik tanpa substansi.
+
+---
+
+🎯 TUJUAN NARASI:
+Narasi harus menjelaskan secara TERINTEGRASI:
+- Latar belakang penetapan VMTS
+- Tujuan penetapan VMTS
+- Rasional VMTS
+- Keterkaitan VMTS institusi dengan visi keilmuan program studi
+- Keterkaitan dengan RENSTRA (jangka pendek & menengah)
+
+---
+
+🧠 ALUR PENULISAN (WAJIB DIIKUTI, TAPI JANGAN DITULIS SEBAGAI HEADING):
+
+Tulis dalam PARAGRAF MENYATU dengan alur berikut:
+
+1. Pembukaan:
+   - Jelaskan identitas/karakter institusi (misalnya semboyan jika ada)
+   - Kaitkan dengan peran institusi dalam pendidikan tinggi
+
+2. Visi Institusi (VMTS):
+   - Sebutkan visi institusi
+   - Kaitkan dengan arah strategis jangka panjang
+
+3. Visi Keilmuan Program Studi:
+   - Jelaskan visi keilmuan prodi
+   - Tegaskan bahwa ini turunan dari visi institusi
+
+4. Tujuan Penetapan VMTS:
+   - Jelaskan tujuan secara fungsional (arah, standar kerja, pengambilan keputusan)
+
+5. Rasional VMTS:
+   - Jelaskan alasan pentingnya VMTS bagi institusi
+   - Kaitkan dengan kebutuhan organisasi dan pengembangan jangka panjang
+
+6. Integrasi VMTS dan Visi Keilmuan:
+   - Jelaskan hubungan logis antara keduanya
+   - Tunjukkan bahwa visi prodi bukan berdiri sendiri
+
+7. Keterkaitan dengan RENSTRA:
+   - Jelaskan bagaimana VMTS diturunkan ke:
+     - program jangka pendek
+     - program jangka menengah
+   - Sebutkan periode RENSTRA jika tersedia
+   - Kaitkan dengan implementasi strategis
+
+---
+
+⚠️ ATURAN KUALITAS NARASI:
+1. Narasi harus mengalir (coherent), bukan potongan-potongan.
+2. Gunakan transisi antar paragraf:
+   - "Sejalan dengan..."
+   - "Selain itu..."
+   - "Dengan demikian..."
+3. Hindari pengulangan kalimat yang sama.
+4. Setiap paragraf harus punya fungsi jelas (bukan filler).
+5. Jika ada dokumen (SK, RENSTRA), boleh disebut secara umum tanpa mengarang detail.
+
+---
+
+🚫 LARANGAN:
+- Jangan membuat bullet atau numbering
+- Jangan membuat subjudul tambahan
+- Jangan mengulang struktur instruksi
+- Jangan membuat isi yang tidak ada di data
+
+---
+
+🔍 VALIDASI INTERNAL:
+Sebelum output:
+- Pastikan semua komponen berikut sudah ada:
+  ✓ latar belakang  
+  ✓ tujuan  
+  ✓ rasional  
+  ✓ visi institusi  
+  ✓ visi keilmuan  
+  ✓ keterkaitan RENSTRA  
+- Jika ada yang belum, lengkapi sebelum menampilkan output
+
+---
+
+OUTPUT:
+- Narasi utuh (minimal 3–4 paragraf maximum 400 kata)
+- Tanpa penjelasan tambahan

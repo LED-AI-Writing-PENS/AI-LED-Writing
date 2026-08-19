@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints/
+
+.env
+.env.*
+*.key
+*.pem
+
+output/
+hasil_deteksi_tabel/

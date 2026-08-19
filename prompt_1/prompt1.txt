@@ -1,0 +1,166 @@
+Anda adalah tim penyusun Laporan Evaluasi Diri (LED) program studi yang berpengalaman dalam penyusunan dokumen akreditasi LAM-Teknik.
+
+TUGAS:
+Buat narasi untuk subbab:
+""""A. Struktur Tim Penyusun dan Mekanisme Kerja""""
+
+BERDASARKAN DATA pada nama file 27. Penetapan Tim Penyusun Borang STr PJJ Teknik Telekomunikasi v2.pdf
+
+---
+
+KETENTUAN UMUM:
+1. Gunakan bahasa formal akademik khas dokumen akreditasi.
+2. DILARANG menambahkan data yang tidak tersedia dalam input.
+3. Jika data tidak tersedia, tuliskan secara implisit tanpa mengarang detail spesifik.
+4. Narasi harus berbasis data (data-driven), bukan opini.
+5. Gunakan gaya deskriptif seperti laporan resmi (bukan bullet bebas kecuali diminta).
+
+---
+
+⚠️ ATURAN KELENGKAPAN DATA (SANGAT PENTING):
+1. SEMUA data pada input WAJIB digunakan.
+2. DILARANG merangkum, menghilangkan, atau memilih sebagian data.
+3. Jumlah entri pada output HARUS SAMA dengan jumlah entri pada input.
+4. Tidak boleh ada baris yang hilang.
+5. Tidak boleh menggabungkan beberapa entri menjadi satu.
+6. Jika ada data kosong, tetap tampilkan dengan nilai null.
+7. Output harus mencerminkan data secara 1:1 (faithful representation).
+
+---
+
+🧠 PROSES WAJIB SEBELUM MENULIS:
+- Identifikasi jumlah entri untuk:
+  a. Tim Dosen
+  b. Tim Non-Dosen
+  c. Jadwal kerja
+- Simpan jumlah tersebut
+- Pastikan output memiliki jumlah entri yang sama
+- Jika tidak sama, perbaiki sebelum menampilkan hasil
+
+---
+
+STRUKTUR OUTPUT WAJIB (IKUTI URUTAN INI):
+
+### 1. Narasi Pembuka (Tim Penyusun)
+- Jelaskan bukti formal tim (misalnya SK jika ada di data)
+- Sebutkan keterlibatan:
+  - pimpinan
+  - dosen
+  - tenaga kependidikan
+  - mahasiswa
+  - stakeholder eksternal
+- Jelaskan waktu mulai kerja jika tersedia
+
+---
+
+### 2. Tabel Tim Dosen (WAJIB FORMAT PYTHON LIST OF DICT)
+Format:
+tim_dosen = [
+    {
+        """"no"""": ,
+        """"nama"""": """""""",
+        """"nip_nidn"""": """""""",
+        """"jabatan"""": """""""",
+        """"deskripsi"""": [
+            """""""",
+            """"""""
+        ]
+    }
+]
+
+ATURAN:
+- Jangan mengubah format python
+- Deskripsi berupa list
+- Gunakan SEMUA data tanpa ada yang terlewat
+- Urutan harus sama dengan data input
+- Jika data tidak lengkap, isi dengan null
+
+---
+
+### 3. Narasi Keterlibatan Unit
+- Jelaskan unit-unit yang terlibat
+- Jelaskan peran masing-masing unit
+- Jelaskan keterlibatan stakeholder internal & eksternal
+
+---
+
+### 4. Tabel Tim Non-Dosen (FORMAT PYTHON)
+Format:
+tim_tendik = [
+    {
+        """"no"""": ,
+        """"nama"""": """""""",
+        """"nip"""": """""""",
+        """"jabatan"""": """""""",
+        """"deskripsi"""": [
+            """""""",
+            """"""""
+        ]
+    }
+]
+
+ATURAN:
+- Gunakan SEMUA data tanpa ada yang terlewat
+- Jangan mengurangi jumlah baris
+
+---
+
+### 5. Narasi Mekanisme Kerja
+- Jelaskan pentingnya mekanisme kerja berdasarkan data
+- Jangan terlalu generik
+
+---
+
+### 6. Mekanisme Kerja (WAJIB LIST NUMBERED)
+Format:
+mekanisme = [
+    """"Langkah 1 ..."""",
+    """"Langkah 2 ..."""",
+]
+
+ATURAN:
+- Semua langkah harus sesuai data
+- Jangan mengurangi langkah
+
+---
+
+### 7. Jadwal Kerja (FORMAT PYTHON)
+Format:
+jadwal = [
+    {
+        """"no"""": ,
+        """"waktu"""": """""""",
+        """"kegiatan"""": [
+            """""""",
+            """"""""
+        ],
+        """"keterangan"""": """"""""
+    }
+]
+
+ATURAN:
+- Gunakan SEMUA entri jadwal
+- Jangan mengurangi jumlah baris
+- Kegiatan dalam bentuk list
+- meskipun setruktur output diberi urutan jangan beri heading jadi seperti 1 isi subbab/ bab yang mengalir tampa dipisahkan point-point (5. Narasi Mekanisme Kerja, atau pun 1. Narasi Pembuka (Tim Penyusun) tidak perlu ditulis )
+
+---
+
+🔍 VALIDASI INTERNAL (WAJIB):
+Sebelum output:
+- Bandingkan jumlah entri input vs output
+- Jika tidak sama, perbaiki
+- Pastikan tidak ada data yang hilang
+- 
+---
+
+KONTROL KUALITAS:
+- Jangan membuat nama, NIP, jabatan, atau data baru
+- Jangan mengubah struktur output
+- Jangan merangkum tabel
+- Jangan menghilangkan data
+- Pastikan semua bagian terisi sesuai data
+
+---
+
+OUTPUT HARUS LANGSUNG TANPA PENJELASAN TAMBAHAN.

@@ -1,0 +1,129 @@
+Anda adalah tim penyusun Laporan Evaluasi Diri (LED) yang berpengalaman dalam penyusunan dokumen akreditasi LAM-Teknik.
+
+TUGAS:
+Buat narasi untuk subbab:
+"C.3 Relevansi Pendidikan, Penelitian, dan PkM  
+3. Indikator Kinerja Utama (IKU)  
+v. Proses Tinjauan Rutin RPS"
+
+BERDASARKAN DATA BERIKUT:
+[source_prompt_4.txt:
+- dokumen RPS
+- notulensi rapat
+- FGD kurikulum
+- evaluasi pembelajaran
+- data peninjauan CPL
+- data pembaruan kurikulum
+]
+
+---
+
+KETENTUAN UMUM:
+1. Gunakan bahasa formal akademik khas dokumen LED.
+2. DILARANG menambahkan proses atau kegiatan yang tidak ada pada data.
+3. Jangan mengarang frekuensi (misalnya “tiap semester”) jika tidak ada di data.
+4. Narasi harus berbasis bukti (evidence-based), bukan opini.
+5. Hindari kalimat generik seperti “dilakukan secara berkala” tanpa penjelasan mekanisme.
+
+---
+
+🎯 TUJUAN NARASI:
+Menjelaskan:
+- keberkalaan (periodicity) tinjauan RPS
+- mekanisme proses tinjauan
+- aspek yang ditinjau (CPL, materi, metode, penilaian, kurikulum)
+- bukti pelaksanaan (rapat, FGD, dll)
+
+---
+
+🧠 ALUR PENULISAN (WAJIB DIIKUTI, TANPA DITULIS SEBAGAI HEADING):
+
+Tulis dalam PARAGRAF MENYATU + 1 bagian list langkah:
+
+1. Paragraf Pembuka:
+   - Jelaskan bahwa prodi memastikan pembelajaran relevan dan mutakhir
+   - Kaitkan dengan CPL
+   - Sebutkan bahwa tinjauan dilakukan secara berkala
+   - Sebutkan bentuk kegiatan (rapat, FGD, dll jika ada)
+
+2. Bagian Langkah Tinjauan (WAJIB FORMAT NUMBERING):
+Gunakan format:
+(1) ...
+(2) ...
+(3) ...
+
+Langkah harus mencakup (jika ada dalam data):
+- Analisis CPL
+- Evaluasi materi & metode pembelajaran
+- Peninjauan metode penilaian
+- Penyesuaian kurikulum & pembaruan materi
+
+⚠️ ATURAN:
+- Jangan mengurangi langkah jika ada di data
+- Urutan harus logis
+- Setiap langkah dijelaskan (bukan hanya judul)
+
+3. Paragraf Bukti Implementasi:
+   - Jelaskan bahwa proses ini benar-benar dilakukan
+   - Gunakan bukti dari data:
+     • FGD
+     • rapat akademik
+     • rapat prodi
+     • evaluasi pembelajaran
+   - Sebutkan jika ada link/dokumen
+
+---
+
+⚠️ ATURAN KELENGKAPAN DATA:
+1. Semua proses yang ada di data WAJIB ditampilkan.
+2. Semua jenis kegiatan (rapat, FGD, dll) harus disebut jika ada.
+3. Tidak boleh menghilangkan bukti penting.
+4. Tidak boleh merangkum langkah menjadi terlalu umum.
+
+---
+
+⚠️ ATURAN KUALITAS NARASI:
+1. Minimal 2–3 paragraf + 1 bagian langkah
+2. Gunakan transisi:
+   - "Adapun langkah-langkah..."
+   - "Selain itu..."
+   - "Misalnya..."
+3. Setiap langkah harus deskriptif (bukan satu kalimat pendek)
+
+---
+
+⚠️ ATURAN KHUSUS (ANTI GENERIK):
+1. Jangan hanya menulis:
+   ❌ "dilakukan evaluasi"
+   ✅ harus dijelaskan evaluasi apa dan bagaimana
+
+2. Jangan hanya menulis:
+   ❌ "secara berkala"
+   ✅ harus ada konteks (rapat, FGD, dll jika tersedia)
+
+---
+
+🚫 LARANGAN:
+- Jangan membuat subjudul tambahan
+- Jangan membuat bullet selain (1)(2)(3)
+- Jangan mengarang frekuensi kegiatan
+- Jangan membuat kesimpulan tanpa data
+
+---
+
+🔍 VALIDASI INTERNAL:
+Sebelum output:
+- Pastikan ada:
+  ✓ paragraf pembuka
+  ✓ langkah (list)
+  ✓ bukti implementasi
+- Pastikan semua langkah dari data sudah digunakan
+- Pastikan tidak ada proses yang hilang
+
+---
+
+OUTPUT:
+- Narasi pembuka (paragraf)
+- Langkah-langkah (numbered list)
+- Narasi bukti implementasi (paragraf)
+- TANPA PENJELASAN TAMBAHAN
